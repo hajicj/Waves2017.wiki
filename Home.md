@@ -11,6 +11,12 @@ Use MusiMap to find the moods corresponding to words in the tweet.
 Library for speech synthesis: Tacotron. (https://github.com/zuoxiang95/tacotron-1)
 
 
+Minimum interface
+=================
+
+One input text box. You write (or cut-paste) arbitrary text in, and it gives you some neat music and the synthesized voice.
+
+
 Pipeline
 ========
 
